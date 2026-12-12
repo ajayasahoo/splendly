@@ -8,6 +8,8 @@ Point both to "#" as placeholder hrefs since the pages don't exist yet.
 
 Do not modify anything else on the page.
 
+git add .
+
 git commit -m "landing: add terms and privacy links to footer”
 
 Create a "Terms and Conditions" page for Spendly.
@@ -22,6 +24,10 @@ Extend base.html if it exists, otherwise match the style of
 landing.html.
 3. In @templates/landing.html, update the "Terms and Conditions"
 footer link href from "#" to "/terms".
+
+Also, make sure the appearance of @templates/terms.html  matches the website's theme 
+
+git add .
 
 git commit -m "landing: add terms and conditions page and route”
 
