@@ -1,16 +1,5 @@
 {
-  "hooks": {
-    "PreToolUse": [
-      {
-        "matcher": "Edit|Write",
-        "hooks": [
-          {
-            "type": "prompt",
-            "prompt": "Are you sure you want to modify this file? $ARGUMENTS",
-            "statusMessage": "Asking for confirmation..."
-          }
-        ]
-      }
-    ]
+  "permissions": {
+    "defaultMode": "acceptEdits"
   }
 }
