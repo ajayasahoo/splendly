@@ -19,9 +19,19 @@
         </p>
         <div class="hero-actions">
             <a href="{{ url_for('register') }}" class="btn-primary">Create free account</a>
-            <a href="#" class="btn-primary">See how it works</a>
+            <button id="openModal" class="btn-primary">See how it works</button>
         </div>
     </div>
+
+    <div id="videoModal" class="modal-overlay">
+        <div class="modal-content">
+            <span id="closeModal" class="modal-close">&times;</span>
+            <div class="video-container">
+                <iframe id="videoPlayer" width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
     <div class="hero-visual">
         <div class="mock-card">
             <div class="mock-dots">
