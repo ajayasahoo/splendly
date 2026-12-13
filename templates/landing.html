@@ -19,29 +19,34 @@
         </p>
         <div class="hero-actions">
             <a href="{{ url_for('register') }}" class="btn-primary">Create free account</a>
-            <a href="#" class="btn-ghost">See how it works</a>
+            <a href="#" class="btn-primary">See how it works</a>
         </div>
     </div>
     <div class="hero-visual">
         <div class="mock-card">
-            <div class="stats-row">
-                <div class="stat">
+            <div class="mock-dots">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+            </div>
+            <div class="stats-container">
+                <div class="stat-card">
                     <span class="stat-label">This month</span>
                     <span class="stat-value">₹18,240</span>
                     <span class="stat-trend">+12% vs last</span>
                 </div>
-                <div class="stat">
+                <div class="stat-card">
                     <span class="stat-label">Budget left</span>
                     <span class="stat-value">₹6,760</span>
                     <span class="stat-trend">43% remaining</span>
                 </div>
-                <div class="stat">
+                <div class="stat-card">
                     <span class="stat-label">Transactions</span>
                     <span class="stat-value">34</span>
                     <span class="stat-trend">this month</span>
                 </div>
             </div>
-            <div class="mock-bars">
+            <div class="bars-container">
                 <div class="mock-bar-row">
                     <span class="mock-cat">Food</span>
                     <div class="mock-bar-track">

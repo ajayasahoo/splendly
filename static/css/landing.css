@@ -45,21 +45,57 @@
 .hero-actions { display: flex; gap: 1rem; justify-content: center; }
 
 .hero-visual {
-    background: var(--paper-card);
+    background: var(--paper-warm);
     padding: 2rem;
     border-radius: var(--radius-lg);
     border: 1px solid var(--border);
-    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
     width: 100%;
     max-width: 700px;
 }
 
-.stats-row {
+.mock-card {
+    position: relative;
+    padding-top: 3rem;
+}
+
+.mock-dots {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    display: flex;
+    gap: 0.5rem;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.dot-red { background: #ff5f56; }
+.dot-yellow { background: #ffbd2e; }
+.dot-green { background: #27c93f; }
+
+.stats-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 1rem;
     margin-bottom: 2rem;
+}
+
+.stat-card {
+    background: var(--paper-card);
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
     text-align: left;
+}
+
+.bars-container {
+    background: var(--paper-card);
+    padding: 2rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
 }
 
 .stat-label { font-size: 0.8rem; color: var(--ink-muted); display: block; margin-bottom: 0.25rem; }
