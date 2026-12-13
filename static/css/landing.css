@@ -33,7 +33,7 @@
     margin-bottom: 1.25rem;
 }
 
-.hero-title .highlight { color: var(--accent); }
+.hero-title .highlight { color: #10b981; }
 
 .hero-subtitle {
     font-size: 1.1rem;
@@ -112,7 +112,7 @@
 }
 .mock-cat { font-size: 0.8rem; color: var(--ink-soft); }
 .mock-bar-track { height: 8px; background: var(--border-soft); border-radius: 4px; overflow: hidden; }
-.mock-bar { height: 100%; background: var(--accent); border-radius: 4px; }
+.mock-bar { height: 100%; background: #f59e0b; border-radius: 4px; }
 .mock-bar-2 { background: #3b82f6; }
 .mock-bar-3 { background: #8b5cf6; }
 
