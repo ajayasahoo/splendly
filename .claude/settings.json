@@ -1,5 +1,4 @@
 {
-  "permissions": {
-    "defaultMode": "acceptEdits"
-  }
+  "promptBeforeChanges": true,
+  "note": "This project requires an explicit plan proposal and user approval before any filesystem changes are applied."
 }
